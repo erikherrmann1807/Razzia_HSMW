@@ -8,7 +8,6 @@
   <p align="center">
     <a href="https://razzia.app"><b>https://razzia.app</b></a> · <a href="https://razzia.app/docs/">Documentation</a>
   </p>
-</p>
 
 ## 🧩 What is this project?
 
